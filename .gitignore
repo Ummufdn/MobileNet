@@ -1,0 +1,8 @@
+tf_env/
+fotograflar/
+test_images/
+mobilenet/egitim/
+mobilenet/gecerleme/
+mobilenet/test/
+*.h5
+__pycache__/
